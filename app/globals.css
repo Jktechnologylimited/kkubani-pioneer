@@ -862,3 +862,21 @@ html {
 }
 
 .chat-avatar{flex-shrink:0;border-radius:50%;overflow:hidden;border:2px solid #ffffff66}.chat-trigger>svg{flex-shrink:0;border-radius:50%}
+
+/* A compact seasonal detail that does not widen the navigation on mobile. */
+.festive-logo {
+  position: relative;
+  display: inline-flex;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+}
+.navbar-christmas-tree {
+  position: absolute;
+  right: -5px;
+  bottom: -2px;
+  width: 22px;
+  height: 30px;
+  filter: drop-shadow(0 1px 1px #ffffff);
+  pointer-events: none;
+}
